@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [3331-find-subtree-sizes-after-changes](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3525-find-x-value-of-array-ii](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/3525-find-x-value-of-array-ii) |
 ## Math
 |  |
@@ -17,4 +18,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3525-find-x-value-of-array-ii](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/3525-find-x-value-of-array-ii) |
+## Hash Table
+|  |
+| ------- |
+| [3331-find-subtree-sizes-after-changes](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/3331-find-subtree-sizes-after-changes) |
+## String
+|  |
+| ------- |
+| [3331-find-subtree-sizes-after-changes](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/3331-find-subtree-sizes-after-changes) |
+## Tree
+|  |
+| ------- |
+| [3331-find-subtree-sizes-after-changes](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/3331-find-subtree-sizes-after-changes) |
+## Depth-First Search
+|  |
+| ------- |
+| [3331-find-subtree-sizes-after-changes](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/3331-find-subtree-sizes-after-changes) |
 <!---LeetCode Topics End-->
