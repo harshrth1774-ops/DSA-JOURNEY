@@ -51,4 +51,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/0410-split-array-largest-sum) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/harshrth1774-ops/DSA-JOURNEY/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
